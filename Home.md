@@ -1,6 +1,6 @@
 HoloLens Conversing
 
-Proposed HoloLens Conversing (HC) would not be possible without the Blockchain Technology, just as the case is with Bitcoin, Ethereum and there like. Specifically, HC allows the entire global population to create, via mutual effort, a new method of exchanging the daily information. HC is extremely inclusive, without any room for discrimination (i.e.disability, origin) and with opportunity to accelerate intelligence, social and personal, as if the civilization one "awakening".
+Proposed HoloLens Conversing (HC) would not be possible without the Blockchain Technology, just as the case is with Bitcoin, Ethereum and there like. Specifically, HC allows the entire global population to create, via mutual effort, a new method of exchanging daily information. HC is extremely inclusive, without any room for discrimination (i.e.disability, origin) and with opportunity to accelerate intelligence, social and personal, as if the civilization one "awakening".
 
 Applications are endless and to be unveiled gradually by participants (Some are listed in point 3 below in parenthesis).
 

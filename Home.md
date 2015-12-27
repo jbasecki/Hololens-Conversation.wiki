@@ -6,7 +6,7 @@ Applications are endless and to be unveiled gradually by participants (Some are 
 
 Plan of action:
 
-1.General: The resulting life scenario (users vs providers) is almost identical to any collaborative DAO such as Lazooz  and others, build using GitTorrent or Backfeed at base.
+General: The resulting life scenario (users vs providers) is almost identical to that of any collaborative DAO such as Lazooz  and others, build using GitTorrent or Backfeed at base.
 
 2. End appearance: As name indicates HC appearance is that of 3D structures representative of chunks of thoughts such as sentences or words seen in English and all traditional ways of expressing. How concise or elaborate those will become remains to be seen.
 

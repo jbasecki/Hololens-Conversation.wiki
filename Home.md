@@ -8,7 +8,7 @@ Plan of action:
 
 General: The resulting life scenario (users vs providers) is almost identical to that of any collaborative DAO such as Lazooz  and others, build using GitTorrent or Backfeed at base.
 
-2. End appearance: As name indicates HC appearance is that of 3D structures representative of chunks of thoughts such as sentences or words seen in English and all traditional ways of expressing. How concise or elaborate those will become remains to be seen.
+2. End appearance: As name indicates HC appearance is in form of 3D structures representing chunks of thoughts such as sentences or words seen in English and all traditional ways of expressing. How concise or elaborate those will become remains to be seen.
 
 3. To achieve such appearance the plan is to translate the Sign Language to holographic images of uniform aesthetics. Since these visual abstracts will have voice translation in the background available, the result will be a Double Modality expression. (Some of immediate applications that come to mind are: learning or direct translating foreign languages, new opportunities for research on cognition, a new brain-computer interface, overcoming barriers of any disability, speeding up comprehension and communication, global alerts)
 

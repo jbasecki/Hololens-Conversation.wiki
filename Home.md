@@ -1,18 +1,21 @@
-HoloLens Conversing
+**SATOsum - beyond math**
 
-Proposed HoloLens Conversing (HC) would not be possible without the Blockchain Technology, just as the case is with Bitcoin, Ethereum and there like. Specifically, HC allows the entire global population to create, via mutual effort, a new method of exchanging daily information. HC is extremely inclusive, without any room for discrimination (i.e.disability, origin) and with opportunity to accelerate intelligence, social and personal, as if the civilization one "awakening".
+**Strictly mathematical collaboration introduced by Ethereum brings SATOsum to life, together with its non-mathematical, but equally powerful (decentralized) brain storming opportunity:**
 
-Applications are endless and to be unveiled gradually by participants (Some are listed in point 3 below in parenthesis).
+Making time-stamping possible allowed the fair cooperation of math-based ideas but let's go beyond math. It is obvious our brains long since the beginning of time to storm freely. Michio Kaku predicts stretching into the Civilization 1 conversing around the current time. Perhaps the seeds of such conversation may be spread via SATOsum. While "sato" part of the name honors the inventor, "sum" stands for the rest of us, the happy Blockchain thinkers.
 
-Plan of action:
+We need conversations that could fly among us quickly, clearly, concisely, perhaps in full chunks of thoughts, perhaps superimposing one another while cooperating with machines and interfacing with deep-brain-monitors. Most importantly, we need conversation that allows access from all willing participants. It must be totally non-discriminating, blind to disabilities and origin, conversation that accelerates intelligence of society and gives new cognitive tools particularly to the youngest, just like Internet and gaming did, so that we can tackle what's in front. (Brain-2-brain as a daily-lang or self-edu or ER-lang and the stable climate is but a start for the "sum" game of real life).
 
-General: The resulting life scenario (users vs providers) is almost identical to that of any collaborative DAO such as Lazooz  and others, build using GitTorrent or Backfeed at base.
+SATOsum needs therefore have a 3D presentation (star-wars-like) and the easiest way to start its development is via translating from the existing Sign Language, using perhaps the Six Sense technology or similar (see links) which later can be transformed to fuller expressions with various applications and characteristics via appropriate software.
 
-2. End appearance: As name indicates HC appearance is in form of 3D structures representing chunks of thoughts such as sentences or words seen in English and all traditional ways of expressing. How concise or elaborate those will become remains to be seen.
+The owners of appropriate equipment as well as SL speakers and other needed skill-reps need to be invited and rewarded via digital currency, giving that currency yet another ethical justification, hard to dispute by law. 
 
-3. To achieve such appearance the plan is to translate the Sign Language to holographic images of uniform aesthetics. Since these visual abstracts will have voice translation in the background available, the result will be a Double Modality expression. (Some of immediate applications that come to mind are: learning or direct translating foreign languages, new opportunities for research on cognition, a new brain-computer interface, overcoming barriers of any disability, speeding up comprehension and communication, global alerts)
 
-4. Mining possibility: Sign Language users will provide translations from chosen stories for children or self-authored paragraphs using a Hololens set-up or similar in exchange for community currency.
-
-5. Domain name thus far chosen is SATOsum.org and the new word "satosum" would mean conversing via above described constructs. The ending "sum" would indicate the number of users and creators. "Satos" is the currency. The specific characteristics of the currency will be described to members only.
-
+https://www.ted.com/talks/pranav_mistry_the_thrilling_potential_of_sixthsense_technology?language=en
+https://www.ted.com/talks/pattie_maes_demos_the_sixth_sense?language=en
+https://www.youtube.com/watch?v=xRWgxYbE2p0
+http://www.gizmag.com/ibrain-stephen-hawking-communicate-brainwaves/23182/
+http://gizmodo.com/5843117/scientists-reconstruct-video-clips-from-brain-activity
+https://mail.google.com/mail/u/0/#sent?projector=1
+https://www.youtube.com/watch?v=aThCr0PsyuA
+http://www.techradar.com/us/reviews/wearables/microsoft-hololens-1281834/review

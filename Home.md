@@ -12,10 +12,17 @@ The owners of appropriate equipment as well as SL speakers and other needed skil
 
 
 https://www.ted.com/talks/pranav_mistry_the_thrilling_potential_of_sixthsense_technology?language=en
+
 https://www.ted.com/talks/pattie_maes_demos_the_sixth_sense?language=en
+
 https://www.youtube.com/watch?v=xRWgxYbE2p0
+
 http://www.gizmag.com/ibrain-stephen-hawking-communicate-brainwaves/23182/
+
 http://gizmodo.com/5843117/scientists-reconstruct-video-clips-from-brain-activity
-https://mail.google.com/mail/u/0/#sent?projector=1
+
+https://www.youtube.com/watch?v=T3UxUVcgI-Y
+
 https://www.youtube.com/watch?v=aThCr0PsyuA
+
 http://www.techradar.com/us/reviews/wearables/microsoft-hololens-1281834/review

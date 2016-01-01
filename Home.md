@@ -21,6 +21,8 @@ http://www.gizmag.com/ibrain-stephen-hawking-communicate-brainwaves/23182/
 
 http://gizmodo.com/5843117/scientists-reconstruct-video-clips-from-brain-activity
 
+http://www.cnn.com/videos/tv/2015/11/23/make-create-innovate-communication-holograms-leia.cnn
+
 https://www.youtube.com/watch?v=T3UxUVcgI-Y
 
 https://www.youtube.com/watch?v=aThCr0PsyuA
